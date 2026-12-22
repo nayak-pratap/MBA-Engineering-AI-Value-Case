@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Engineering AI Value Case</title>
+<meta name="description" content="Evidence-tagged value case for engineering AI use cases. Separates measured inputs from assumptions.">
+<style>
+/*__STYLE__*/
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <h1>Engineering AI Value Case</h1>
+    <p class="tagline">What is an AI use case worth, how much of that is evidence, and which assumption could break it?</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="casebar" aria-label="Cases">
+    <div class="casebar-main">
+      <label for="case-select">Case</label>
+      <select id="case-select"></select>
+    </div>
+    <div class="casebar-actions">
+      <button type="button" id="btn-new">New case</button>
+      <button type="button" id="btn-dup">Duplicate</button>
+      <button type="button" id="btn-import">Import JSON</button>
+      <button type="button" id="btn-delete" class="danger">Delete</button>
+      <input type="file" id="file-import" accept="application/json,.json" hidden>
+    </div>
+  </section>
+
+  <div id="banner" class="banner" hidden></div>
+
+  <div class="layout">
+    <section id="editor" class="editor" aria-label="Inputs"></section>
+    <section id="result" class="result" aria-label="Result" aria-live="polite"></section>
+  </div>
+</main>
+
+<a id="stickybar" class="stickybar" href="#result" hidden></a>
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+<footer class="wrap foot">
+  <p>A decision aid, not a forecast. Method, formulas and limits: <a href="docs/METHOD.md">docs/METHOD.md</a>. Data stays in your browser unless you export it.</p>
+</footer>
+
+<script>
+/*__SCRIPT__*/
+</script>
+<noscript>This page needs JavaScript.</noscript>
+</body>
+</html>
